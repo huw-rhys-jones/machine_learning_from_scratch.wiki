@@ -15,7 +15,7 @@ When you generally read about "AI" what the author or journalist usually is refe
 During the early days of my PhD, I was struggling to conceptualise exactly what a machine learning model is. A fellow student in their 3rd year of doctoral study gave me this explanation which has stuck with me ever since:
 
 
->A machine learning model is like a box. There are inputs to this box (we call these the features of the model) and the model produces outputs (we call these the predictions of the model). There are various levers and knobs on the side of this box which adjust the what prediction the model makes based on the input features it is given.
+>A machine learning model is like a box. There are inputs to this box (we call these the features of the model) and the model produces outputs (we call these the predictions of the model). There are various levers and knobs on the side of this box which adjust what prediction the model makes based on the input features it is given.
 >
 >For any given input (x) there is a value we wish the model to output called the *ground truth* (y). Similarly, for any input (x), there is the prediction of the model (ŷ).
 >
