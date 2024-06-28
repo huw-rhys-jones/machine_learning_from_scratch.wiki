@@ -6,7 +6,7 @@ Before we begin building a machine learning model, shouldn't we define what it i
 
 *What most people think of when they hear the term "AI"*
 
-I have to be honest, this really irritates me. It's been for many decades a [trope in the public domain](https://tvtropes.org/pmwiki/pmwiki.php/Main/ArtificialIntelligence) that AI should be associated with robots or malevolent computers bent on destroying or enslaving humanity. Another trope I often see is that AI or other advanced computing techniques are about to mass replace humans in various jobs, resulting in widespread unemployment and obsolescence of people in general. I don't want to get too much into the philosophy of the safety or ethics of machine learning, but I don't think either of the above scenarios is very realistic.
+I have to be honest, this really irritates me. It's been for many decades a [trope in the public domain](https://tvtropes.org/pmwiki/pmwiki.php/Main/ArtificialIntelligence) that AI should be associated with robots or malevolent computers bent on destroying or enslaving humanity. Another trope I often see is that AI or other advanced computing techniques are about to mass replace humans in various jobs, resulting in widespread unemployment and obsolescence of people in general. I don't want to get too much into the philosophy of the safety or societal impact of machine learning, but I don't think either of the above scenarios is very realistic.
 
 ## So what is it really?
 
