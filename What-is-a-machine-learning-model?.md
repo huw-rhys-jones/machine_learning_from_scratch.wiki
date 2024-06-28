@@ -23,7 +23,7 @@ During the early days of my PhD, I was struggling to conceptualise exactly what 
 
 But what's inside the box? Based on the hype around machine learning, you'd be forgiven for thinking it was something magical or glamorous. In fact, the box is just filled with numbers. These numbers as arranged in blocks of numbers called [matrices](https://www.mathsisfun.com/algebra/matrix-introduction.html) (a single block of such numbers is known as a matrix). On the input side, the features are multiplied with the first of these matrices to produce a set of values. If the model consists of more than a single matrix, the values are multiplied by the next matrix, and so on, until we reach the output side.
 
-![ml_model](https://github.com/huw-rhys-jones/machine_learning_from_scratch/assets/43721202/62087a98-0856-402b-8241-31dcec8c0ec4)
+![ml_model](https://github.com/huw-rhys-jones/machine_learning_from_scratch/assets/43721202/22739f02-2fa8-4cd2-bb84-d8d7c6ae767a)
 
 *What an "AI" really is*
 
