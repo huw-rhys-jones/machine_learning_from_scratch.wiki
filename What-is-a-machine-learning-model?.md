@@ -10,7 +10,7 @@ I have to be honest, this really irritates me. It's been for many decades a [tro
 
 ## So what is it really?
 
-When you generally read about "AI" (and I don't use quotation marks here for emphasis, I use them to mock the term) what the author or journalist usually is referring to is a machine learning model, perhaps with some pre or post processing bolted on to make it look more impressive. But what does a machine learning model actually consist of and how does it work?
+When you generally read about "AI" what the author or journalist usually is referring to is a machine learning model, perhaps with some pre or post processing bolted on to make it look more impressive. But what does a machine learning model actually consist of and how does it work?
 
 During the early days of my PhD, I was struggling to conceptualise exactly what a machine learning model is. A fellow student in their 3rd year of doctoral study gave me this explanation which has stuck with me ever since:
 
