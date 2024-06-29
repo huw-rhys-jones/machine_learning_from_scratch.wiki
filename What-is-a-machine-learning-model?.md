@@ -33,6 +33,8 @@ So a machine learning model is just a bunch of numbers being multiplied together
 
 So if an “AI” or machine learning model is just a bunch of numbers being multiplied together, how exactly does [ChatGPT](https://chatgpt.com/auth/login) have a conversion with me? Well it turns out that some interesting pre and post processing is done on the inputs to these models (the text you type in) and the outputs (the response or answer the model gives).
 
-All words can be represented by numbers. The interface you use to converse with these models converts your prompt to such numbers which are then fed into the model and manipulated in the way we discussed in the previous section. Conversely, on the other side of the model, the outputs will be converted from a numerical representation into a series of words (the reply of the model)
+All words can be represented by numbers. The interface you use to converse with these models converts your prompt to such numbers which are then fed into the model and manipulated in the way we discussed in the previous section. Conversely, on the other side of the model, the outputs will be converted from a numerical representation into a series of words (the reply of the model).
+
+So with all the seemingly human “intelligence” of these models, all of its apparent knowledge and wisdom, all of this is simply a calculation. With all of the hype surrounding these models, I think the truly remarkable thing is that a huge amount of the information of our world can be represented by a calculation (albeit in the case of these models it may be millions or even billions of calculations).
 
 
