@@ -16,8 +16,7 @@ Before we go any further, we need to talk about the two main types of machine le
 
 In classification, the model predicts a categorical output. Lets look at a few examples. At the time of writing, the men's [2024 UEFA European Football Championship](https://www.uefa.com/euro2024/) is well underway, meaning that everyone is talking about football and footballers. As a fanatic of this sport, I am going to use some examples from the footballing world.
 
-
+Let's start by imagining we can make a machine learning model that can predict what all us sports fans 
 
  *yes* or *no* (binary),*up*, *down*, *left* or *right* (multi-class classification
 
-At the time of writing, the men's [2024 UEFA European Football Championship](https://www.uefa.com/euro2024/) is well underway, meaning that everyone is talking about football and footballers. One thing that comes up time and time against in discussions in the pub and in the commentary box is: what makes a good footballer? Let's take two physical character
