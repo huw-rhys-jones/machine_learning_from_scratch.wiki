@@ -31,7 +31,11 @@ Outside of the world of sport, other uses for regression models may be predictin
 
 ### Classification vs Regression
 
-Whether a machine learning problem uses a classification or regression will depend entirely on what sort of data you have and the type of thing you want to predict.
+Whether a machine learning problem uses a classification or regression will depend entirely on what sort of data you have and the type of thing you want to predict. If you want to predict the category of something or get a yes/no answer, you'll chose **classification**. If you want a number value associated with something, you'll pick **regression**.
+
+Both classification and regression can be broken down and explored further and we'll do that in later tutorials. 
+
+When I was first learning how to practically use machine learning, I noticed that the majority of focus and tutorials were on classification, not regression.
  
 
 What factors and characteristics of each team can be we use to compare them and predict who's going to win? Off the top of my head, I can think of the following:
